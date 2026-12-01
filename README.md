@@ -14,7 +14,9 @@ python, and maybe for once in forever, I'll manage to finish a full year of AoC.
 
 Year    | Progress  | Bar
 ------- | --------- | --------------------------------------
-➡️ 2024  | 13.5 / 25 | ![2024](https://geps.dev/progress/54/)
+➡️ 2026 | 1 / 12 | ![2026](https://geps.dev/progress/8/)
+2025    | 0 / 12 | ![2025](https://geps.dev/progress/0/)
+2024    | 13.5 / 25 | ![2024](https://geps.dev/progress/54/)
 2023    | 9.5 / 25  | ![2023](https://geps.dev/progress/38/)
 2022    | 12 / 25   | ![2022](https://geps.dev/progress/48/)
 2021    | 12 / 25   | ![2021](https://geps.dev/progress/48/)
